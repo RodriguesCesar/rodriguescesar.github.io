@@ -3,6 +3,10 @@ const translations = {
     pageTitle: "César Rodrigues de Sousa | Tech Lead & Engenheiro de Software",
     description:
       "Portfólio de César Rodrigues de Sousa, Tech Lead e Engenheiro de Software Sênior especialista em .NET, arquitetura distribuída e cloud.",
+    ogTitle: "César Rodrigues de Sousa | Tech Lead & Engenheiro de Software",
+    ogDescription:
+      "Portfólio profissional com foco em .NET, arquitetura distribuída, cloud e liderança técnica.",
+    avatar_alt: "Foto de César Rodrigues de Sousa",
     role: "Tech Lead & Engenheiro de Software Sênior",
     location_label: "Local:",
     phone_label: "Telefone:",
@@ -16,6 +20,13 @@ const translations = {
       "Especialista em Engenharia de Software com forte atuação em .NET (legado ao .NET 10), microsserviços, APIs e sistemas distribuídos.",
     summary_text_2:
       "Experiência com Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker e integração de soluções com IA.",
+    projects_title: "Projetos em destaque",
+    project_agente_desc:
+      "API resiliente com hardening de segurança, observabilidade e decisões determinísticas.",
+    project_portal_desc:
+      "Plataforma educacional web com foco em experiência do usuário e arquitetura moderna.",
+    project_multiagent_desc:
+      "Experimentos e soluções multiagente com integração de IA aplicada ao negócio.",
     stack_title: "Stack principal",
     experience_title: "Experiência profissional",
     senior_dev_analyst: "Analista Desenvolvedor Sênior",
@@ -41,6 +52,10 @@ const translations = {
     pageTitle: "César Rodrigues de Sousa | Tech Lead & Software Engineer",
     description:
       "Portfolio of César Rodrigues de Sousa, Tech Lead and Senior Software Engineer focused on .NET, distributed architecture and cloud.",
+    ogTitle: "César Rodrigues de Sousa | Tech Lead & Software Engineer",
+    ogDescription:
+      "Professional portfolio focused on .NET, distributed architecture, cloud and technical leadership.",
+    avatar_alt: "Photo of César Rodrigues de Sousa",
     role: "Tech Lead & Senior Software Engineer",
     location_label: "Location:",
     phone_label: "Phone:",
@@ -54,6 +69,13 @@ const translations = {
       "Software Engineering specialist with strong experience in .NET (legacy to .NET 10), microservices, APIs and distributed systems.",
     summary_text_2:
       "Hands-on with Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker and AI solution integration.",
+    projects_title: "Featured projects",
+    project_agente_desc:
+      "Resilient API with security hardening, observability and deterministic decisions.",
+    project_portal_desc:
+      "Educational web platform focused on user experience and modern architecture.",
+    project_multiagent_desc:
+      "Multi-agent experiments and solutions integrating AI into business workflows.",
     stack_title: "Core stack",
     experience_title: "Professional experience",
     senior_dev_analyst: "Senior Software Engineer",
@@ -62,8 +84,7 @@ const translations = {
     exp_softtek_2:
       "Design and support of microservices with .NET Core, TypeScript and Next.js.",
     exp_softtek_3: "Resilience implementation with Outbox, Retry, DLQ and Idempotency.",
-    exp_nexo_1:
-      "Modernization of legacy systems into highly available REST APIs.",
+    exp_nexo_1: "Modernization of legacy systems into highly available REST APIs.",
     exp_nexo_2:
       "Asynchronous integration with RabbitMQ for critical workflow decoupling.",
     exp_nexo_3:
@@ -80,7 +101,13 @@ const translations = {
 
 const langButtons = document.querySelectorAll(".lang-btn");
 const translatableNodes = document.querySelectorAll("[data-i18n]");
+const translatableAttrs = document.querySelectorAll("[data-i18n-attr]");
 const descriptionMeta = document.querySelector('meta[name="description"]');
+const ogTitleMeta = document.querySelector('meta[property="og:title"]');
+const ogDescriptionMeta = document.querySelector('meta[property="og:description"]');
+const twitterTitleMeta = document.querySelector('meta[name="twitter:title"]');
+const twitterDescriptionMeta = document.querySelector('meta[name="twitter:description"]');
+const ogLocaleMeta = document.querySelector('meta[property="og:locale"]');
 
 function applyLanguage(lang) {
   const current = translations[lang] || translations["pt-BR"];
@@ -92,10 +119,43 @@ function applyLanguage(lang) {
     }
   });
 
+  translatableAttrs.forEach((node) => {
+    const mapping = node.dataset.i18nAttr;
+    if (!mapping) {
+      return;
+    }
+
+    const [attr, key] = mapping.split(":");
+    if (attr && key && current[key]) {
+      node.setAttribute(attr.trim(), current[key]);
+    }
+  });
+
   document.documentElement.lang = lang;
   document.title = current.pageTitle;
+
   if (descriptionMeta) {
     descriptionMeta.setAttribute("content", current.description);
+  }
+
+  if (ogTitleMeta) {
+    ogTitleMeta.setAttribute("content", current.ogTitle);
+  }
+
+  if (ogDescriptionMeta) {
+    ogDescriptionMeta.setAttribute("content", current.ogDescription);
+  }
+
+  if (twitterTitleMeta) {
+    twitterTitleMeta.setAttribute("content", current.ogTitle);
+  }
+
+  if (twitterDescriptionMeta) {
+    twitterDescriptionMeta.setAttribute("content", current.ogDescription);
+  }
+
+  if (ogLocaleMeta) {
+    ogLocaleMeta.setAttribute("content", lang === "en" ? "en_US" : "pt_BR");
   }
 
   langButtons.forEach((button) => {
