@@ -22,16 +22,16 @@ const translations = {
       "Experiência com Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker e integração de soluções com IA.",
     results_title: "Cases e resultados",
     results_intro:
-      "Exemplos de impacto técnico com foco em escala, confiabilidade e velocidade de entrega.",
-    metric_1: "Disponibilidade em serviços críticos",
-    metric_2: "Redução de tempo de resposta em APIs estratégicas",
-    metric_3: "Ganho de produtividade com automação de deploy",
+      "Resultados orientados a negócio, combinando escala, redução de risco operacional e aceleração de entrega.",
+    metric_1: "Disponibilidade sustentada em serviços críticos",
+    metric_2: "Melhoria de performance em APIs estratégicas",
+    metric_3: "Aceleração de produtividade com automação de release",
     result_item_1:
-      "Liderança em modernização de legado para arquitetura distribuída com deploy contínuo.",
+      "Condução de programas de modernização com redução de dívida técnica e aumento da previsibilidade de entrega.",
     result_item_2:
-      "Implantação de observabilidade ponta a ponta com métricas, logs e traces para resposta rápida a incidentes.",
+      "Estruturação de observabilidade executiva para reduzir MTTR e fortalecer governança de incidentes.",
     result_item_3:
-      "Padronização de práticas de engenharia elevando previsibilidade e qualidade de entregas.",
+      "Definição de padrões de engenharia que sustentaram crescimento com qualidade, segurança e eficiência de custos.",
     social_proof_title: "Depoimentos e prova social",
     social_proof_intro:
       "Feedbacks representativos sobre liderança, qualidade técnica e colaboração.",
@@ -104,16 +104,16 @@ const translations = {
       "Hands-on with Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker and AI solution integration.",
     results_title: "Cases and outcomes",
     results_intro:
-      "Examples of technical impact focused on scale, reliability and delivery speed.",
-    metric_1: "Availability on critical services",
-    metric_2: "API response-time reduction on strategic platforms",
-    metric_3: "Productivity gain with deployment automation",
+      "Business-oriented outcomes combining scale, operational risk reduction and faster delivery.",
+    metric_1: "Sustained availability on critical services",
+    metric_2: "Performance gains on strategic APIs",
+    metric_3: "Productivity acceleration through release automation",
     result_item_1:
-      "Led legacy modernization into distributed architecture with continuous delivery.",
+      "Led modernization programs that reduced technical debt and improved delivery predictability.",
     result_item_2:
-      "Implemented end-to-end observability with metrics, logs and traces for faster incident response.",
+      "Implemented executive-grade observability to lower MTTR and strengthen incident governance.",
     result_item_3:
-      "Standardized engineering practices to improve predictability and delivery quality.",
+      "Established engineering standards that supported growth with quality, security and cost efficiency.",
     social_proof_title: "Testimonials and social proof",
     social_proof_intro:
       "Representative feedback on leadership, technical quality and collaboration.",
