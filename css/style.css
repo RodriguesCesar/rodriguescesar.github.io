@@ -168,19 +168,31 @@ body {
   transform: translateY(-2px);
 }
 
-.btn-primary {
+.btn-primary,
+.btn-secondary {
   display: block;
   width: 100%;
   padding: 11px 14px;
   border-radius: 12px;
   text-decoration: none;
-  color: #fff;
-  background: linear-gradient(135deg, #6f7dff, #8b5cf6);
   font-weight: 700;
-  transition: transform 0.2s ease, filter 0.2s ease;
+  text-align: center;
+  transition: transform 0.2s ease, filter 0.2s ease, background 0.2s ease;
 }
 
-.btn-primary:hover {
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, #6f7dff, #8b5cf6);
+}
+
+.btn-secondary {
+  color: #d8e2ff;
+  background: #1b233d;
+  border: 1px solid #334170;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
   transform: translateY(-1px);
   filter: brightness(1.08);
 }
@@ -192,6 +204,8 @@ body {
 
 .content .card {
   padding: 24px;
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 420px;
 }
 
 .content .card:nth-child(1) {
@@ -246,6 +260,44 @@ h4 {
 
 p {
   color: var(--muted);
+}
+
+.results-intro {
+  margin-bottom: 12px;
+}
+
+.result-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.metric-card {
+  background: #151a28;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.metric-card strong {
+  display: block;
+  font-size: 1.18rem;
+  color: #c7d4ff;
+}
+
+.metric-card span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.results-list {
+  margin-left: 18px;
+  color: var(--muted);
+}
+
+.results-list li {
+  margin-bottom: 6px;
 }
 
 .projects-grid {
@@ -343,6 +395,17 @@ p {
   font-size: 2rem;
 }
 
+.cta-card {
+  border-color: #384784;
+}
+
+.cta-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
 @keyframes fadeUp {
   from {
     opacity: 0;
@@ -359,6 +422,7 @@ p {
   .card,
   .project-card,
   .btn-primary,
+  .btn-secondary,
   .social a {
     animation: none !important;
     transition: none !important;
@@ -375,6 +439,10 @@ p {
   }
 
   .split {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-actions {
     grid-template-columns: 1fr;
   }
 }
