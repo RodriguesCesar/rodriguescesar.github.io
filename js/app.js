@@ -20,6 +20,18 @@ const translations = {
       "Especialista em Engenharia de Software com forte atuação em .NET (legado ao .NET 10), microsserviços, APIs e sistemas distribuídos.",
     summary_text_2:
       "Experiência com Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker e integração de soluções com IA.",
+    results_title: "Cases e resultados",
+    results_intro:
+      "Exemplos de impacto técnico com foco em escala, confiabilidade e velocidade de entrega.",
+    metric_1: "Disponibilidade em serviços críticos",
+    metric_2: "Redução de tempo de resposta em APIs estratégicas",
+    metric_3: "Ganho de produtividade com automação de deploy",
+    result_item_1:
+      "Liderança em modernização de legado para arquitetura distribuída com deploy contínuo.",
+    result_item_2:
+      "Implantação de observabilidade ponta a ponta com métricas, logs e traces para resposta rápida a incidentes.",
+    result_item_3:
+      "Padronização de práticas de engenharia elevando previsibilidade e qualidade de entregas.",
     projects_title: "Projetos em destaque",
     project_agente_desc:
       "API resiliente com hardening de segurança, observabilidade e decisões determinísticas.",
@@ -46,7 +58,12 @@ const translations = {
     cert_title: "Certificação",
     english_level_label: "Inglês:",
     english_level: "Intermediário",
-    tools_title: "Ferramentas e ecossistema"
+    tools_title: "Ferramentas e ecossistema",
+    cta_title: "Vamos construir algo grande juntos?",
+    cta_text:
+      "Aberto para oportunidades como Tech Lead, arquitetura de soluções e projetos estratégicos.",
+    cta_primary: "Falar por e-mail",
+    cta_secondary: "Conectar no LinkedIn"
   },
   en: {
     pageTitle: "César Rodrigues de Sousa | Tech Lead & Software Engineer",
@@ -69,6 +86,18 @@ const translations = {
       "Software Engineering specialist with strong experience in .NET (legacy to .NET 10), microservices, APIs and distributed systems.",
     summary_text_2:
       "Hands-on with Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS, Kubernetes, Docker and AI solution integration.",
+    results_title: "Cases and outcomes",
+    results_intro:
+      "Examples of technical impact focused on scale, reliability and delivery speed.",
+    metric_1: "Availability on critical services",
+    metric_2: "API response-time reduction on strategic platforms",
+    metric_3: "Productivity gain with deployment automation",
+    result_item_1:
+      "Led legacy modernization into distributed architecture with continuous delivery.",
+    result_item_2:
+      "Implemented end-to-end observability with metrics, logs and traces for faster incident response.",
+    result_item_3:
+      "Standardized engineering practices to improve predictability and delivery quality.",
     projects_title: "Featured projects",
     project_agente_desc:
       "Resilient API with security hardening, observability and deterministic decisions.",
@@ -95,7 +124,12 @@ const translations = {
     cert_title: "Certification",
     english_level_label: "English:",
     english_level: "Intermediate",
-    tools_title: "Tools and ecosystem"
+    tools_title: "Tools and ecosystem",
+    cta_title: "Shall we build something remarkable together?",
+    cta_text:
+      "Open to opportunities as Tech Lead, solution architecture and strategic initiatives.",
+    cta_primary: "Send an email",
+    cta_secondary: "Connect on LinkedIn"
   }
 };
 

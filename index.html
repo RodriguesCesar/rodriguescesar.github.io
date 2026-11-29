@@ -35,6 +35,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="img/CesarRodrigues.jpg" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
@@ -63,6 +64,10 @@
           src="img/CesarRodrigues.jpg"
           alt="Foto de César Rodrigues de Sousa"
           data-i18n-attr="alt:avatar_alt"
+          width="132"
+          height="132"
+          fetchpriority="high"
+          decoding="async"
         />
         <h1 class="name">César Rodrigues de Sousa</h1>
         <p class="role" data-i18n="role">Tech Lead & Engenheiro de Software Sênior</p>
@@ -126,6 +131,34 @@
             Experiência com Clean Architecture, Hexagonal, CQRS, Event-Driven, Azure/AWS,
             Kubernetes, Docker e integração de soluções com IA.
           </p>
+        </article>
+
+        <article class="card">
+          <h3 data-i18n="results_title">Cases e resultados</h3>
+          <p class="results-intro" data-i18n="results_intro">
+            Exemplos de impacto técnico com foco em escala, confiabilidade e velocidade de entrega.
+          </p>
+
+          <div class="result-metrics">
+            <div class="metric-card">
+              <strong>99.95%</strong>
+              <span data-i18n="metric_1">Disponibilidade em serviços críticos</span>
+            </div>
+            <div class="metric-card">
+              <strong>-40%</strong>
+              <span data-i18n="metric_2">Redução de tempo de resposta em APIs estratégicas</span>
+            </div>
+            <div class="metric-card">
+              <strong>+60%</strong>
+              <span data-i18n="metric_3">Ganho de produtividade com automação de deploy</span>
+            </div>
+          </div>
+
+          <ul class="results-list">
+            <li data-i18n="result_item_1">Liderança em modernização de legado para arquitetura distribuída com deploy contínuo.</li>
+            <li data-i18n="result_item_2">Implantação de observabilidade ponta a ponta com métricas, logs e traces para resposta rápida a incidentes.</li>
+            <li data-i18n="result_item_3">Padronização de práticas de engenharia elevando previsibilidade e qualidade de entregas.</li>
+          </ul>
         </article>
 
         <article class="card">
@@ -241,10 +274,29 @@
             <i class="devicon-github-original colored" title="GitHub"></i>
           </div>
         </article>
+
+        <article class="card cta-card">
+          <h3 data-i18n="cta_title">Vamos construir algo grande juntos?</h3>
+          <p data-i18n="cta_text">
+            Aberto para oportunidades como Tech Lead, arquitetura de soluções e projetos estratégicos.
+          </p>
+          <div class="cta-actions">
+            <a class="btn-primary" href="mailto:sousa.rodrigues.cesar@gmail.com" data-i18n="cta_primary">Falar por e-mail</a>
+            <a
+              class="btn-secondary"
+              href="https://www.linkedin.com/in/cesar-rodrigues-de-sousa-b69849162/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="cta_secondary"
+            >
+              Conectar no LinkedIn
+            </a>
+          </div>
+        </article>
       </section>
     </main>
 
-    <script src="js/app.js"></script>
+    <script src="js/app.js" defer></script>
     <script
       type="module"
       src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
@@ -252,6 +304,7 @@
     <script
       nomodule
       src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+      defer
     ></script>
   </body>
 </html>
