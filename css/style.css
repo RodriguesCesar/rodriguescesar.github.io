@@ -93,6 +93,32 @@ body {
   animation: fadeUp 0.55s ease both;
 }
 
+.interactive-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.interactive-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 20%, rgba(142, 164, 255, 0.08) 50%, transparent 80%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.interactive-card:hover {
+  transform: translateY(-2px);
+  border-color: #3c4f95;
+  box-shadow: 0 28px 56px rgba(0, 0, 0, 0.52);
+}
+
+.interactive-card:hover::after {
+  opacity: 1;
+}
+
 .profile {
   position: sticky;
   top: 20px;
@@ -300,6 +326,30 @@ p {
   margin-bottom: 6px;
 }
 
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.testimonial-card {
+  background: #151a28;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.testimonial-card p {
+  color: #d8deee;
+  font-style: italic;
+}
+
+.testimonial-card footer {
+  margin-top: 10px;
+  color: #9aa9d1;
+  font-size: 0.88rem;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -420,6 +470,7 @@ p {
 
 @media (prefers-reduced-motion: reduce) {
   .card,
+  .interactive-card,
   .project-card,
   .btn-primary,
   .btn-secondary,

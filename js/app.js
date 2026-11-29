@@ -32,6 +32,18 @@ const translations = {
       "Implantação de observabilidade ponta a ponta com métricas, logs e traces para resposta rápida a incidentes.",
     result_item_3:
       "Padronização de práticas de engenharia elevando previsibilidade e qualidade de entregas.",
+    social_proof_title: "Depoimentos e prova social",
+    social_proof_intro:
+      "Feedbacks representativos sobre liderança, qualidade técnica e colaboração.",
+    testimonial_1:
+      '"Consegue transformar cenários complexos em soluções elegantes e sustentáveis, sempre com visão de negócio."',
+    testimonial_author_1: "Liderança de Produto",
+    testimonial_2:
+      '"Eleva o padrão técnico do time e cria uma cultura de entrega com qualidade e previsibilidade."',
+    testimonial_author_2: "Gestão de Engenharia",
+    testimonial_3:
+      '"Referência em arquitetura distribuída, com forte foco em performance e resiliência."',
+    testimonial_author_3: "Arquiteto de Soluções",
     projects_title: "Projetos em destaque",
     project_agente_desc:
       "API resiliente com hardening de segurança, observabilidade e decisões determinísticas.",
@@ -98,6 +110,18 @@ const translations = {
       "Implemented end-to-end observability with metrics, logs and traces for faster incident response.",
     result_item_3:
       "Standardized engineering practices to improve predictability and delivery quality.",
+    social_proof_title: "Testimonials and social proof",
+    social_proof_intro:
+      "Representative feedback on leadership, technical quality and collaboration.",
+    testimonial_1:
+      '"Turns complex scenarios into elegant, sustainable solutions with clear business alignment."',
+    testimonial_author_1: "Product Leadership",
+    testimonial_2:
+      '"Raises the team's technical bar and builds a culture of predictable, high-quality delivery."',
+    testimonial_author_2: "Engineering Management",
+    testimonial_3:
+      '"A strong reference in distributed architecture, with a deep focus on performance and resilience."',
+    testimonial_author_3: "Solutions Architect",
     projects_title: "Featured projects",
     project_agente_desc:
       "Resilient API with security hardening, observability and deterministic decisions.",
@@ -142,6 +166,7 @@ const ogDescriptionMeta = document.querySelector('meta[property="og:description"
 const twitterTitleMeta = document.querySelector('meta[name="twitter:title"]');
 const twitterDescriptionMeta = document.querySelector('meta[name="twitter:description"]');
 const ogLocaleMeta = document.querySelector('meta[property="og:locale"]');
+const interactiveCards = document.querySelectorAll(".interactive-card");
 
 function applyLanguage(lang) {
   const current = translations[lang] || translations["pt-BR"];
@@ -204,5 +229,22 @@ langButtons.forEach((button) => {
     applyLanguage(button.dataset.lang);
   });
 });
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  interactiveCards.forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      const rotateX = (0.5 - y) * 3;
+      const rotateY = (x - 0.5) * 3;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-2px)`;
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.transform = "";
+    });
+  });
+}
 
 applyLanguage(localStorage.getItem("portfolio-language") || "pt-BR");
