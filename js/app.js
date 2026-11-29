@@ -65,9 +65,13 @@ const translations = {
     exp_nexo_3:
       "Otimização de bancos Oracle (PL/SQL) e SQL Server (T-SQL) em cenários de alto volume.",
     education_title: "Formação",
+    education_postgrad: "Pós-graduação em Arquitetura e Engenharia de Software (em andamento)",
+    education_postgrad_school: "IBMEC (2026 - 2027)",
     education_degree: "Bacharelado em Ciência da Computação",
     education_school: "Universidade Plínio Leite (2014)",
-    cert_title: "Certificação",
+    cert_title: "Certificações e idiomas",
+    cert_docker: "DevOps: Construindo e gerindo containers com Docker",
+    cert_identity: "IdentityServer4",
     english_level_label: "Inglês:",
     english_level: "Intermediário",
     tools_title: "Ferramentas e ecossistema",
@@ -117,7 +121,7 @@ const translations = {
       '"Turns complex scenarios into elegant, sustainable solutions with clear business alignment."',
     testimonial_author_1: "Product Leadership",
     testimonial_2:
-      '"Raises the team's technical bar and builds a culture of predictable, high-quality delivery."',
+      '"Raises the team\'s technical bar and builds a culture of predictable, high-quality delivery."',
     testimonial_author_2: "Engineering Management",
     testimonial_3:
       '"A strong reference in distributed architecture, with a deep focus on performance and resilience."',
@@ -143,9 +147,13 @@ const translations = {
     exp_nexo_3:
       "Performance tuning for Oracle (PL/SQL) and SQL Server (T-SQL) in high-volume scenarios.",
     education_title: "Education",
+    education_postgrad: "Postgraduate degree in Software Architecture and Engineering (in progress)",
+    education_postgrad_school: "IBMEC (2026 - 2027)",
     education_degree: "Bachelor's degree in Computer Science",
     education_school: "Universidade Plínio Leite (2014)",
-    cert_title: "Certification",
+    cert_title: "Certifications and languages",
+    cert_docker: "DevOps: Building and managing containers with Docker",
+    cert_identity: "IdentityServer4",
     english_level_label: "English:",
     english_level: "Intermediate",
     tools_title: "Tools and ecosystem",

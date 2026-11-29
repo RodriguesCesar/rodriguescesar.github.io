@@ -326,6 +326,17 @@ p {
   margin-bottom: 6px;
 }
 
+.cert-list {
+  margin-left: 18px;
+  color: var(--muted);
+  display: grid;
+  gap: 6px;
+}
+
+.cert-list li strong {
+  color: var(--text);
+}
+
 .testimonials-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
