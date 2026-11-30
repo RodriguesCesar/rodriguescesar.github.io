@@ -9,6 +9,8 @@
     />
     <meta name="robots" content="index,follow" />
     <meta name="author" content="César Rodrigues de Sousa" />
+    <meta name="theme-color" content="#090a0d" />
+    <meta name="color-scheme" content="dark" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="César Rodrigues Portfolio" />
@@ -19,6 +21,7 @@
     />
     <meta property="og:url" content="https://rodriguescesar.github.io/" />
     <meta property="og:image" content="https://rodriguescesar.github.io/img/CesarRodrigues.jpg" />
+    <meta property="og:image:alt" content="Foto de César Rodrigues de Sousa" />
     <meta property="og:locale" content="pt_BR" />
 
     <meta name="twitter:card" content="summary_large_image" />
@@ -28,8 +31,12 @@
       content="Portfólio profissional com foco em .NET, arquitetura distribuída, cloud e liderança técnica."
     />
     <meta name="twitter:image" content="https://rodriguescesar.github.io/img/CesarRodrigues.jpg" />
+    <meta name="twitter:image:alt" content="Foto de César Rodrigues de Sousa" />
 
     <link rel="canonical" href="https://rodriguescesar.github.io/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://rodriguescesar.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://rodriguescesar.github.io/" />
+    <link rel="alternate" hreflang="x-default" href="https://rodriguescesar.github.io/" />
 
     <title>César Rodrigues de Sousa | Tech Lead & Software Engineer</title>
 
@@ -45,19 +52,43 @@
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
     />
     <link rel="stylesheet" href="css/style.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "César Rodrigues de Sousa",
+        "url": "https://rodriguescesar.github.io/",
+        "image": "https://rodriguescesar.github.io/img/CesarRodrigues.jpg",
+        "jobTitle": "Tech Lead & Senior Software Engineer",
+        "email": "mailto:sousa.rodrigues.cesar@gmail.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/cesar-rodrigues-de-sousa-b69849162/",
+          "https://github.com/RodriguesCesar"
+        ],
+        "knowsAbout": [
+          ".NET",
+          "Software Architecture",
+          "Distributed Systems",
+          "Cloud Computing",
+          "DevOps"
+        ]
+      }
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content" data-i18n="skip_to_content">Pular para o conteúdo principal</a>
     <div class="aurora"></div>
 
     <header class="topbar container">
       <a class="brand" href="#">César Rodrigues</a>
-      <div class="language-switch" role="group" aria-label="Language switcher">
-        <button class="lang-btn active" data-lang="pt-BR">PT-BR</button>
-        <button class="lang-btn" data-lang="en">EN</button>
+      <div class="language-switch" role="group" aria-label="Seletor de idioma" data-i18n-attr="aria-label:language_switcher_aria">
+        <button class="lang-btn active" data-lang="pt-BR" aria-label="Alterar para Português" data-i18n-attr="aria-label:lang_pt_aria">PT-BR</button>
+        <button class="lang-btn" data-lang="en" aria-label="Switch to English" data-i18n-attr="aria-label:lang_en_aria">EN</button>
       </div>
     </header>
 
-    <main class="container layout">
+    <main id="main-content" class="container layout">
       <aside class="profile card interactive-card">
         <img
           class="avatar"
@@ -107,7 +138,7 @@
           rel="noopener noreferrer"
           data-i18n="github_button"
         >
-          Ver projetos no GitHub
+          Ver projetos e contribuições no GitHub
         </a>
       </aside>
 
@@ -136,28 +167,28 @@
         <article class="card interactive-card">
           <h3 data-i18n="results_title">Cases e resultados</h3>
           <p class="results-intro" data-i18n="results_intro">
-            Exemplos de impacto técnico com foco em escala, confiabilidade e velocidade de entrega.
+            Resultados orientados a negócio, combinando escala, redução de risco operacional e aceleração de entrega.
           </p>
 
           <div class="result-metrics">
             <div class="metric-card">
               <strong>99.95%</strong>
-              <span data-i18n="metric_1">Disponibilidade em serviços críticos</span>
+              <span data-i18n="metric_1">Disponibilidade sustentada em serviços críticos</span>
             </div>
             <div class="metric-card">
               <strong>-40%</strong>
-              <span data-i18n="metric_2">Redução de tempo de resposta em APIs estratégicas</span>
+              <span data-i18n="metric_2">Melhoria de performance em APIs estratégicas</span>
             </div>
             <div class="metric-card">
               <strong>+60%</strong>
-              <span data-i18n="metric_3">Ganho de produtividade com automação de deploy</span>
+              <span data-i18n="metric_3">Aceleração de produtividade com automação de release</span>
             </div>
           </div>
 
           <ul class="results-list">
-            <li data-i18n="result_item_1">Liderança em modernização de legado para arquitetura distribuída com deploy contínuo.</li>
-            <li data-i18n="result_item_2">Implantação de observabilidade ponta a ponta com métricas, logs e traces para resposta rápida a incidentes.</li>
-            <li data-i18n="result_item_3">Padronização de práticas de engenharia elevando previsibilidade e qualidade de entregas.</li>
+            <li data-i18n="result_item_1">Condução de programas de modernização com redução de dívida técnica e aumento da previsibilidade de entrega.</li>
+            <li data-i18n="result_item_2">Estruturação de observabilidade executiva para reduzir MTTR e fortalecer governança de incidentes.</li>
+            <li data-i18n="result_item_3">Definição de padrões de engenharia que sustentaram crescimento com qualidade, segurança e eficiência de custos.</li>
           </ul>
         </article>
 
