@@ -6,11 +6,16 @@ const translations = {
     ogTitle: "César Rodrigues de Sousa | Tech Lead & Engenheiro de Software",
     ogDescription:
       "Portfólio profissional com foco em .NET, arquitetura distribuída, cloud e liderança técnica.",
+    ogImageAlt: "Foto de César Rodrigues de Sousa",
     avatar_alt: "Foto de César Rodrigues de Sousa",
+    skip_to_content: "Pular para o conteúdo principal",
+    language_switcher_aria: "Seletor de idioma",
+    lang_pt_aria: "Alterar para Português",
+    lang_en_aria: "Alterar para Inglês",
     role: "Tech Lead & Engenheiro de Software Sênior",
     location_label: "Local:",
     phone_label: "Telefone:",
-    github_button: "Ver projetos no GitHub",
+    github_button: "Ver projetos e contribuições no GitHub",
     hero_tag: "Tech Lead • .NET • Arquitetura Distribuída",
     hero_title: "Transformando sistemas críticos em plataformas escaláveis",
     hero_text:
@@ -88,11 +93,16 @@ const translations = {
     ogTitle: "César Rodrigues de Sousa | Tech Lead & Software Engineer",
     ogDescription:
       "Professional portfolio focused on .NET, distributed architecture, cloud and technical leadership.",
+    ogImageAlt: "Photo of César Rodrigues de Sousa",
     avatar_alt: "Photo of César Rodrigues de Sousa",
+    skip_to_content: "Skip to main content",
+    language_switcher_aria: "Language switcher",
+    lang_pt_aria: "Switch to Portuguese",
+    lang_en_aria: "Switch to English",
     role: "Tech Lead & Senior Software Engineer",
     location_label: "Location:",
     phone_label: "Phone:",
-    github_button: "View projects on GitHub",
+    github_button: "View projects and contributions on GitHub",
     hero_tag: "Tech Lead • .NET • Distributed Architecture",
     hero_title: "Turning critical systems into scalable platforms",
     hero_text:
@@ -171,8 +181,10 @@ const translatableAttrs = document.querySelectorAll("[data-i18n-attr]");
 const descriptionMeta = document.querySelector('meta[name="description"]');
 const ogTitleMeta = document.querySelector('meta[property="og:title"]');
 const ogDescriptionMeta = document.querySelector('meta[property="og:description"]');
+const ogImageAltMeta = document.querySelector('meta[property="og:image:alt"]');
 const twitterTitleMeta = document.querySelector('meta[name="twitter:title"]');
 const twitterDescriptionMeta = document.querySelector('meta[name="twitter:description"]');
+const twitterImageAltMeta = document.querySelector('meta[name="twitter:image:alt"]');
 const ogLocaleMeta = document.querySelector('meta[property="og:locale"]');
 const interactiveCards = document.querySelectorAll(".interactive-card");
 
@@ -213,12 +225,20 @@ function applyLanguage(lang) {
     ogDescriptionMeta.setAttribute("content", current.ogDescription);
   }
 
+  if (ogImageAltMeta) {
+    ogImageAltMeta.setAttribute("content", current.ogImageAlt);
+  }
+
   if (twitterTitleMeta) {
     twitterTitleMeta.setAttribute("content", current.ogTitle);
   }
 
   if (twitterDescriptionMeta) {
     twitterDescriptionMeta.setAttribute("content", current.ogDescription);
+  }
+
+  if (twitterImageAltMeta) {
+    twitterImageAltMeta.setAttribute("content", current.ogImageAlt);
   }
 
   if (ogLocaleMeta) {
