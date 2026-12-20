@@ -1,0 +1,73 @@
+import { useMemo, useState } from "react";
+import BackgroundScene from "./BackgroundScene";
+import { projects, translations } from "./i18n";
+
+function useReducedMotion() {
+  return useMemo(() => {
+    if (typeof window === "undefined" || !window.matchMedia) return false;
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }, []);
+}
+
+export default function App() {
+  const [lang, setLang] = useState("pt-BR");
+  const t = translations[lang];
+  const reducedMotion = useReducedMotion();
+
+  return (
+    <div className="app-shell">
+      <BackgroundScene reducedMotion={reducedMotion} />
+      <header className="top-nav">
+        <div className="brand">{t.name}</div>
+        <nav>
+          <a href="#projects">{t.navProjects}</a>
+          <a href="#about">{t.navAbout}</a>
+          <a href="#contact">{t.navContact}</a>
+        </nav>
+        <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
+          {lang === "pt-BR" ? "EN" : "PT-BR"}
+        </button>
+      </header>
+
+      <main>
+        <section className="hero glass">
+          <p className="hero-tag">{t.heroTag}</p>
+          <h1>{t.heroTitle}</h1>
+          <p className="hero-text">{t.heroText}</p>
+          <div className="hero-meta">{t.role}</div>
+        </section>
+
+        <section id="projects" className="content-block glass">
+          <h2>{t.projectsTitle}</h2>
+          <div className="cards">
+            {projects.map((project) => (
+              <a className="card" key={project.title} href={project.href} target="_blank" rel="noreferrer">
+                <span className="badge">{project.badge}</span>
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section id="about" className="content-block glass">
+          <h2>{t.aboutTitle}</h2>
+          <p>{t.aboutText}</p>
+        </section>
+
+        <section id="contact" className="content-block glass contact">
+          <h2>{t.contactTitle}</h2>
+          <p>{t.contactText}</p>
+          <div className="cta-row">
+            <a href="mailto:cesarsousa783@gmail.com" className="btn">
+              {t.ctaEmail}
+            </a>
+            <a href="https://www.linkedin.com/in/cesarrodriguesdesousa/" target="_blank" rel="noreferrer" className="btn ghost">
+              {t.ctaLinkedin}
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  );
+}
