@@ -3,9 +3,9 @@ export const translations = {
     name: "César Rodrigues de Sousa",
     role: "Tech Lead & Engenheiro de Software Sênior",
     heroTag: "Tech Lead • .NET • Arquitetura Distribuída",
-    heroTitle: "Visual 3D elegante para destacar impacto técnico e estratégico",
+    heroTitle: "César Rodrigues de Sousa — Tech Lead e Engenheiro de Software Sênior",
     heroText:
-      "Mais de 12 anos entregando plataformas escaláveis com foco em arquitetura, confiabilidade e evolução contínua.",
+      "Este portfólio apresenta minha trajetória profissional, principais projetos e resultados em arquitetura, liderança técnica e evolução de produtos digitais.",
     navProjects: "Projetos",
     navAbout: "Resumo",
     navContact: "Contato",
@@ -23,9 +23,9 @@ export const translations = {
     name: "César Rodrigues de Sousa",
     role: "Tech Lead & Senior Software Engineer",
     heroTag: "Tech Lead • .NET • Distributed Architecture",
-    heroTitle: "An elegant 3D experience to highlight technical and strategic impact",
+    heroTitle: "César Rodrigues de Sousa — Tech Lead & Senior Software Engineer",
     heroText:
-      "Over 12 years delivering scalable platforms focused on architecture, reliability and continuous evolution.",
+      "This portfolio presents my professional journey, key projects, and outcomes in architecture, technical leadership, and digital product evolution.",
     navProjects: "Projects",
     navAbout: "Summary",
     navContact: "Contact",
