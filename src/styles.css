@@ -120,6 +120,41 @@ main {
   padding: 1.5rem;
 }
 
+.content-block > p {
+  color: var(--muted);
+}
+
+.about-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.about-panel {
+  background: rgba(15, 23, 42, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.9rem;
+  padding: 1rem;
+}
+
+.about-panel h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #cdd7ff;
+}
+
+.about-panel ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.about-panel li {
+  color: #d7ddfa;
+}
+
 .cards {
   display: grid;
   gap: 1rem;

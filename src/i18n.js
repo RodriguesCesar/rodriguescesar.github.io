@@ -10,9 +10,21 @@ export const translations = {
     navAbout: "Resumo",
     navContact: "Contato",
     projectsTitle: "Projetos em destaque",
-    aboutTitle: "Resumo profissional",
+    aboutTitle: "Apresentação profissional para entrevistas",
     aboutText:
-      "Especialista em .NET, sistemas distribuídos, cloud e modernização de produtos críticos com governança de engenharia.",
+      "Sou Tech Lead e Engenheiro de Software Sênior com experiência em arquitetura de soluções, liderança técnica e entrega de produtos digitais escaláveis.",
+    aboutHighlightsTitle: "Resumo executivo",
+    aboutHighlights: [
+      "Mais de 12 anos em engenharia de software com atuação ponta a ponta: discovery, arquitetura, implementação e evolução contínua.",
+      "Especialista em .NET, sistemas distribuídos, cloud e modernização de aplicações críticas com foco em confiabilidade e performance.",
+      "Atuação em liderança técnica com mentoria, definição de padrões, governança de qualidade e colaboração entre produto, negócio e engenharia.",
+    ],
+    aboutInterviewTitle: "Como eu agrego valor em uma vaga",
+    aboutInterviewPoints: [
+      "Transformo objetivos de negócio em entregas técnicas claras, com priorização orientada a impacto.",
+      "Estruturo times para acelerar entregas sem perder qualidade, com práticas de observabilidade, segurança e testes.",
+      "Conduzo decisões arquiteturais com visão de médio e longo prazo, reduzindo risco técnico e custo de manutenção.",
+    ],
     contactTitle: "Vamos construir algo grande juntos?",
     contactText:
       "Aberto para oportunidades em liderança técnica, arquitetura e iniciativas estratégicas.",
@@ -30,9 +42,21 @@ export const translations = {
     navAbout: "Summary",
     navContact: "Contact",
     projectsTitle: "Featured projects",
-    aboutTitle: "Professional summary",
+    aboutTitle: "Professional profile for interviews",
     aboutText:
-      "Specialist in .NET, distributed systems, cloud and modernization of critical products with strong engineering governance.",
+      "I am a Tech Lead and Senior Software Engineer with experience in solution architecture, technical leadership, and delivery of scalable digital products.",
+    aboutHighlightsTitle: "Executive summary",
+    aboutHighlights: [
+      "12+ years in software engineering across the full lifecycle: discovery, architecture, implementation, and continuous evolution.",
+      "Specialist in .NET, distributed systems, cloud, and modernization of critical applications with strong reliability and performance focus.",
+      "Hands-on technical leadership including mentoring, engineering standards, quality governance, and cross-functional collaboration.",
+    ],
+    aboutInterviewTitle: "How I create value in a role",
+    aboutInterviewPoints: [
+      "I translate business goals into clear technical execution plans prioritized by impact.",
+      "I help teams speed up delivery without sacrificing quality through observability, security, and testing practices.",
+      "I lead architecture decisions with mid and long-term perspective to reduce technical risk and maintenance cost.",
+    ],
     contactTitle: "Shall we build something remarkable together?",
     contactText:
       "Open to opportunities in technical leadership, architecture and strategic initiatives.",

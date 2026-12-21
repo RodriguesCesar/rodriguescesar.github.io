@@ -53,6 +53,24 @@ export default function App() {
         <section id="about" className="content-block glass">
           <h2>{t.aboutTitle}</h2>
           <p>{t.aboutText}</p>
+          <div className="about-grid">
+            <article className="about-panel">
+              <h3>{t.aboutHighlightsTitle}</h3>
+              <ul>
+                {t.aboutHighlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+            <article className="about-panel">
+              <h3>{t.aboutInterviewTitle}</h3>
+              <ul>
+                {t.aboutInterviewPoints.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+          </div>
         </section>
 
         <section id="contact" className="content-block glass contact">
