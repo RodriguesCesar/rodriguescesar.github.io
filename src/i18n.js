@@ -70,21 +70,27 @@ export const projects = [
     title: "AgenteDecisao",
     badge: ".NET",
     href: "https://github.com/RodriguesCesar/AgenteDecisao",
-    description:
-      "API resiliente com hardening de segurança, observabilidade e decisões determinísticas.",
+    descriptionPt:
+      "Plataforma de decisão com API resiliente, hardening de segurança e observabilidade para aumentar confiabilidade em cenários críticos.",
+    descriptionEn:
+      "Decision platform with a resilient API, security hardening, and observability to increase reliability in critical scenarios.",
   },
   {
     title: "PortalAluno",
     badge: "TypeScript",
     href: "https://github.com/RodriguesCesar/PortalAluno",
-    description:
-      "Plataforma educacional web com foco em experiência do usuário e arquitetura moderna.",
+    descriptionPt:
+      "Plataforma educacional web com arquitetura moderna, foco em experiência do usuário e evolução contínua orientada a produto.",
+    descriptionEn:
+      "Educational web platform with modern architecture, strong user experience focus, and continuous product-driven evolution.",
   },
   {
     title: "AiMultiAgent",
     badge: "AI",
     href: "https://github.com/RodriguesCesar/AiMultiAgent",
-    description:
-      "Experimentos multiagente com integração de IA aplicada ao negócio.",
+    descriptionPt:
+      "Laboratório de IA multiagente para validar estratégias de automação e aplicação prática de inteligência artificial no negócio.",
+    descriptionEn:
+      "Multi-agent AI lab to validate automation strategies and practical business applications of artificial intelligence.",
   },
 ];

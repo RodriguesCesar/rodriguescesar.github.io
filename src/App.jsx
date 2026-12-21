@@ -40,13 +40,16 @@ export default function App() {
         <section id="projects" className="content-block glass">
           <h2>{t.projectsTitle}</h2>
           <div className="cards">
-            {projects.map((project) => (
-              <a className="card" key={project.title} href={project.href} target="_blank" rel="noreferrer">
-                <span className="badge">{project.badge}</span>
-                <h3>{project.title}</h3>
-                <p>{project.description}</p>
-              </a>
-            ))}
+            {projects.map((project) => {
+              const description = lang === "pt-BR" ? project.descriptionPt : project.descriptionEn;
+              return (
+                <a className="card" key={project.title} href={project.href} target="_blank" rel="noreferrer">
+                  <span className="badge">{project.badge}</span>
+                  <h3>{project.title}</h3>
+                  <p>{description}</p>
+                </a>
+              );
+            })}
           </div>
         </section>
 
