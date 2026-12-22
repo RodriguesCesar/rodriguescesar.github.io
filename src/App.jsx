@@ -79,6 +79,14 @@ export default function App() {
         <section id="contact" className="content-block glass contact">
           <h2>{t.contactTitle}</h2>
           <p>{t.contactText}</p>
+          <div className="contact-panel">
+            <h3>{t.contactHighlightsTitle}</h3>
+            <ul>
+              {t.contactHighlights.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
           <div className="cta-row">
             <a href="mailto:cesarsousa783@gmail.com" className="btn">
               {t.ctaEmail}

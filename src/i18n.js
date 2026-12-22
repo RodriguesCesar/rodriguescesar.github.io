@@ -27,9 +27,15 @@ export const translations = {
     ],
     contactTitle: "Vamos construir algo grande juntos?",
     contactText:
-      "Aberto para oportunidades em liderança técnica, arquitetura e iniciativas estratégicas.",
-    ctaEmail: "Falar por e-mail",
-    ctaLinkedin: "Conectar no LinkedIn",
+      "Estou disponível para processos seletivos em posições de Tech Lead e Engenharia Sênior, contribuindo com visão estratégica e execução técnica de alto nível.",
+    contactHighlightsTitle: "Perfil ideal de oportunidade",
+    contactHighlights: [
+      "Liderança técnica de times e squads com foco em previsibilidade, qualidade e entrega contínua.",
+      "Arquitetura de soluções em .NET, sistemas distribuídos e cloud com foco em escala e resiliência.",
+      "Parceria com produto e negócio para transformar objetivos estratégicos em resultados mensuráveis.",
+    ],
+    ctaEmail: "Agendar conversa por e-mail",
+    ctaLinkedin: "Falar no LinkedIn",
   },
   en: {
     name: "César Rodrigues de Sousa",
@@ -59,9 +65,15 @@ export const translations = {
     ],
     contactTitle: "Shall we build something remarkable together?",
     contactText:
-      "Open to opportunities in technical leadership, architecture and strategic initiatives.",
-    ctaEmail: "Send an email",
-    ctaLinkedin: "Connect on LinkedIn",
+      "I am available for interview processes for Tech Lead and Senior Engineering roles, bringing both strategic vision and high-level technical execution.",
+    contactHighlightsTitle: "Ideal opportunity profile",
+    contactHighlights: [
+      "Technical leadership for teams and squads with focus on predictability, quality, and continuous delivery.",
+      "Solution architecture in .NET, distributed systems, and cloud with strong scalability and resilience focus.",
+      "Strong partnership with product and business stakeholders to turn strategic goals into measurable outcomes.",
+    ],
+    ctaEmail: "Schedule a conversation by email",
+    ctaLinkedin: "Message me on LinkedIn",
   },
 };
 
