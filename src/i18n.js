@@ -5,14 +5,14 @@ export const translations = {
     heroTag: "Tech Lead • .NET • Arquitetura Distribuída",
     heroTitle: "César Rodrigues de Sousa — Tech Lead e Engenheiro de Software Sênior",
     heroText:
-      "Este portfólio apresenta minha trajetória profissional, principais projetos e resultados em arquitetura, liderança técnica e evolução de produtos digitais.",
+      "Portfólio profissional com foco em arquitetura de software, liderança técnica e geração de resultado de negócio através de tecnologia.",
     navProjects: "Projetos",
     navAbout: "Resumo",
     navContact: "Contato",
     projectsTitle: "Projetos em destaque",
     aboutTitle: "Apresentação profissional para entrevistas",
     aboutText:
-      "Sou Tech Lead e Engenheiro de Software Sênior com experiência em arquitetura de soluções, liderança técnica e entrega de produtos digitais escaláveis.",
+      "Sou Tech Lead e Engenheiro de Software Sênior com experiência em arquitetura de soluções, liderança técnica e entrega de produtos digitais escaláveis, seguros e sustentáveis.",
     aboutHighlightsTitle: "Resumo executivo",
     aboutHighlights: [
       "Mais de 12 anos em engenharia de software com atuação ponta a ponta: discovery, arquitetura, implementação e evolução contínua.",
@@ -24,6 +24,25 @@ export const translations = {
       "Transformo objetivos de negócio em entregas técnicas claras, com priorização orientada a impacto.",
       "Estruturo times para acelerar entregas sem perder qualidade, com práticas de observabilidade, segurança e testes.",
       "Conduzo decisões arquiteturais com visão de médio e longo prazo, reduzindo risco técnico e custo de manutenção.",
+    ],
+    keywordsTitle: "Competências-chave (ATS)",
+    keywords: [
+      ".NET",
+      "C#",
+      "ASP.NET Core",
+      "Arquitetura de Microserviços",
+      "Sistemas Distribuídos",
+      "Cloud Architecture",
+      "Azure",
+      "AWS",
+      "CI/CD",
+      "DevOps",
+      "Observabilidade",
+      "Segurança de Aplicações",
+      "Liderança Técnica",
+      "Mentoria de Times",
+      "Arquitetura de Software",
+      "Escalabilidade",
     ],
     contactTitle: "Vamos construir algo grande juntos?",
     contactText:
@@ -43,14 +62,14 @@ export const translations = {
     heroTag: "Tech Lead • .NET • Distributed Architecture",
     heroTitle: "César Rodrigues de Sousa — Tech Lead & Senior Software Engineer",
     heroText:
-      "This portfolio presents my professional journey, key projects, and outcomes in architecture, technical leadership, and digital product evolution.",
+      "Professional portfolio focused on software architecture, technical leadership, and business impact through technology.",
     navProjects: "Projects",
     navAbout: "Summary",
     navContact: "Contact",
     projectsTitle: "Featured projects",
     aboutTitle: "Professional profile for interviews",
     aboutText:
-      "I am a Tech Lead and Senior Software Engineer with experience in solution architecture, technical leadership, and delivery of scalable digital products.",
+      "I am a Tech Lead and Senior Software Engineer with experience in solution architecture, technical leadership, and delivery of scalable, secure, and sustainable digital products.",
     aboutHighlightsTitle: "Executive summary",
     aboutHighlights: [
       "12+ years in software engineering across the full lifecycle: discovery, architecture, implementation, and continuous evolution.",
@@ -62,6 +81,25 @@ export const translations = {
       "I translate business goals into clear technical execution plans prioritized by impact.",
       "I help teams speed up delivery without sacrificing quality through observability, security, and testing practices.",
       "I lead architecture decisions with mid and long-term perspective to reduce technical risk and maintenance cost.",
+    ],
+    keywordsTitle: "Core skills (ATS)",
+    keywords: [
+      ".NET",
+      "C#",
+      "ASP.NET Core",
+      "Microservices Architecture",
+      "Distributed Systems",
+      "Cloud Architecture",
+      "Azure",
+      "AWS",
+      "CI/CD",
+      "DevOps",
+      "Observability",
+      "Application Security",
+      "Technical Leadership",
+      "Team Mentoring",
+      "Software Architecture",
+      "Scalability",
     ],
     contactTitle: "Shall we build something remarkable together?",
     contactText:
@@ -83,7 +121,7 @@ export const projects = [
     badge: ".NET",
     href: "https://github.com/RodriguesCesar/AgenteDecisao",
     descriptionPt:
-      "Plataforma de decisão com API resiliente, hardening de segurança e observabilidade para aumentar confiabilidade em cenários críticos.",
+      "Plataforma de decisão com API resiliente, hardening de segurança e observabilidade para elevar confiabilidade operacional em cenários críticos.",
     descriptionEn:
       "Decision platform with a resilient API, security hardening, and observability to increase reliability in critical scenarios.",
   },
@@ -92,7 +130,7 @@ export const projects = [
     badge: "TypeScript",
     href: "https://github.com/RodriguesCesar/PortalAluno",
     descriptionPt:
-      "Plataforma educacional web com arquitetura moderna, foco em experiência do usuário e evolução contínua orientada a produto.",
+      "Plataforma educacional web com arquitetura moderna, foco em experiência do usuário e evolução contínua orientada a métricas de produto.",
     descriptionEn:
       "Educational web platform with modern architecture, strong user experience focus, and continuous product-driven evolution.",
   },
@@ -101,7 +139,7 @@ export const projects = [
     badge: "AI",
     href: "https://github.com/RodriguesCesar/AiMultiAgent",
     descriptionPt:
-      "Laboratório de IA multiagente para validar estratégias de automação e aplicação prática de inteligência artificial no negócio.",
+      "Laboratório de IA multiagente para validar automação inteligente e acelerar a aplicação prática de IA em desafios de negócio.",
     descriptionEn:
       "Multi-agent AI lab to validate automation strategies and practical business applications of artificial intelligence.",
   },

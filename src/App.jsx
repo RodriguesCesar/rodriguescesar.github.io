@@ -56,6 +56,16 @@ export default function App() {
         <section id="about" className="content-block glass">
           <h2>{t.aboutTitle}</h2>
           <p>{t.aboutText}</p>
+          <div className="keywords-block">
+            <h3>{t.keywordsTitle}</h3>
+            <div className="keywords-list">
+              {t.keywords.map((keyword) => (
+                <span key={keyword} className="keyword-pill">
+                  {keyword}
+                </span>
+              ))}
+            </div>
+          </div>
           <div className="about-grid">
             <article className="about-panel">
               <h3>{t.aboutHighlightsTitle}</h3>
