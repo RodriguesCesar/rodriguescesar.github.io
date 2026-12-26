@@ -1,6 +1,7 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import BackgroundScene from "./BackgroundScene";
 import { translations } from "./i18n";
+import heroPhoto from "../img/CesarRodrigues.jpg";
 
 function useReducedMotion() {
   return useMemo(() => {
@@ -11,12 +12,23 @@ function useReducedMotion() {
 
 export default function App() {
   const [lang, setLang] = useState("pt-BR");
+  const [theme, setTheme] = useState(() => {
+    if (typeof window === "undefined") return "dark";
+    const saved = window.localStorage.getItem("site-theme");
+    if (saved === "dark" || saved === "light") return saved;
+    return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  });
   const t = translations[lang];
   const reducedMotion = useReducedMotion();
 
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    window.localStorage.setItem("site-theme", theme);
+  }, [theme]);
+
   return (
     <div className="app-shell" id="top">
-      <BackgroundScene reducedMotion={reducedMotion} />
+      <BackgroundScene reducedMotion={reducedMotion} theme={theme} />
       <header className="top-nav">
         <div className="brand">{t.name}</div>
         <nav>
@@ -26,25 +38,40 @@ export default function App() {
           <a href="#skills">{t.navSkills}</a>
           <a href="#contact">{t.navContact}</a>
         </nav>
-        <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
-          {lang === "pt-BR" ? "EN" : "PT-BR"}
-        </button>
+        <div className="top-actions">
+          <button className="theme-switch" onClick={() => setTheme((prev) => (prev === "dark" ? "light" : "dark"))}>
+            {theme === "dark" ? t.themeLight : t.themeDark}
+          </button>
+          <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
+            {lang === "pt-BR" ? "EN" : "PT-BR"}
+          </button>
+        </div>
       </header>
 
       <main>
         <section className="hero glass">
-          <p className="hero-tag">{t.heroTag}</p>
-          <h1>{t.heroTitle}</h1>
-          <p className="hero-text">{t.heroText}</p>
-          <div className="hero-meta">{t.role}</div>
-          <p className="hero-location">{t.location}</p>
-          <div className="cta-row">
-            <a href="#contact" className="btn">
-              {t.ctaPrimary}
-            </a>
-            <a href="#projects" className="btn ghost">
-              {t.ctaSecondary}
-            </a>
+          <div className="hero-layout">
+            <div className="hero-copy">
+              <p className="hero-tag">{t.heroTag}</p>
+              <h1>{t.heroTitle}</h1>
+              <p className="hero-text">{t.heroText}</p>
+              <div className="hero-meta">{t.role}</div>
+              <p className="hero-location">{t.location}</p>
+              <div className="cta-row">
+                <a href="#contact" className="btn">
+                  {t.ctaPrimary}
+                </a>
+                <a href="#projects" className="btn ghost">
+                  {t.ctaSecondary}
+                </a>
+                <a href="/cv/Cesar-Rodrigues-CV.pdf" download className="btn ghost">
+                  {t.ctaResume}
+                </a>
+              </div>
+            </div>
+            <div className="hero-photo-wrap">
+              <img src={heroPhoto} alt={t.heroPhotoAlt} className="hero-photo" />
+            </div>
           </div>
         </section>
 

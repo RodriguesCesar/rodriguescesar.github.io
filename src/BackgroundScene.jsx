@@ -62,17 +62,19 @@ function Rings({ reducedMotion }) {
   ));
 }
 
-export default function BackgroundScene({ reducedMotion }) {
+export default function BackgroundScene({ reducedMotion, theme }) {
+  const isLight = theme === "light";
+
   return (
     <div className="scene-wrap" aria-hidden="true">
       <Canvas camera={{ position: [0, 0, 5], fov: 50 }} dpr={[1, 1.6]}>
-        <color attach="background" args={["#070a14"]} />
-        <ambientLight intensity={0.85} />
-        <pointLight position={[3, 3, 4]} intensity={3.2} color="#7c8cff" />
-        <pointLight position={[-3, -2, 2]} intensity={1.6} color="#22d3ee" />
+        <color attach="background" args={[isLight ? "#e9edf8" : "#070a14"]} />
+        <ambientLight intensity={isLight ? 1.05 : 0.85} />
+        <pointLight position={[3, 3, 4]} intensity={isLight ? 2.2 : 3.2} color="#7c8cff" />
+        <pointLight position={[-3, -2, 2]} intensity={isLight ? 1.1 : 1.6} color="#22d3ee" />
         <CoreShape reducedMotion={reducedMotion} />
         <Rings reducedMotion={reducedMotion} />
-        <Stars radius={85} depth={28} count={1500} factor={2.6} fade speed={reducedMotion ? 0 : 0.45} />
+        <Stars radius={85} depth={28} count={isLight ? 900 : 1500} factor={isLight ? 1.8 : 2.6} fade speed={reducedMotion ? 0 : 0.45} />
         <OrbitControls enableZoom={false} enablePan={false} autoRotate={!reducedMotion} autoRotateSpeed={0.35} />
       </Canvas>
     </div>

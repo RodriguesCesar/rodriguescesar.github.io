@@ -6,6 +6,20 @@
   --accent: #8ea4ff;
   --glass: rgba(15, 23, 42, 0.58);
   --glass-border: rgba(255, 255, 255, 0.16);
+  --nav-start: rgba(5, 8, 18, 0.82);
+  --nav-end: rgba(5, 8, 18, 0.3);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e9edf8;
+  --text: #1b2948;
+  --muted: #4a5a7d;
+  --accent: #4f6dd8;
+  --glass: rgba(255, 255, 255, 0.68);
+  --glass-border: rgba(59, 82, 144, 0.26);
+  --nav-start: rgba(226, 234, 252, 0.92);
+  --nav-end: rgba(226, 234, 252, 0.62);
 }
 
 * {
@@ -43,7 +57,7 @@ body,
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem 2rem;
-  background: linear-gradient(180deg, rgba(5, 8, 18, 0.82), rgba(5, 8, 18, 0.3));
+  background: linear-gradient(180deg, var(--nav-start), var(--nav-end));
   backdrop-filter: blur(7px);
 }
 
@@ -62,13 +76,20 @@ body,
   font-weight: 700;
 }
 
-.lang-switch {
+.lang-switch,
+.theme-switch {
   border: 1px solid var(--glass-border);
   border-radius: 999px;
-  background: rgba(14, 21, 43, 0.75);
+  background: color-mix(in srgb, var(--bg) 68%, #12224f 32%);
   color: var(--text);
   padding: 0.45rem 0.85rem;
   cursor: pointer;
+}
+
+.top-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 main {
@@ -90,6 +111,34 @@ main {
 
 .hero {
   padding: 2.4rem;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.hero-photo-wrap {
+  justify-self: center;
+  width: 220px;
+  height: 220px;
+  border-radius: 1.1rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(160deg, rgba(42, 59, 118, 0.5), rgba(15, 23, 42, 0.7));
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .hero h1 {
@@ -501,10 +550,54 @@ main {
   }
 }
 
+:root[data-theme="light"] .hero-meta,
+:root[data-theme="light"] .hero-location,
+:root[data-theme="light"] .section-subtitle,
+:root[data-theme="light"] .experience-head span,
+:root[data-theme="light"] .experience-company,
+:root[data-theme="light"] .about-panel h3,
+:root[data-theme="light"] .impact-list li,
+:root[data-theme="light"] .about-panel li,
+:root[data-theme="light"] .experience-card li {
+  color: #2f4167;
+}
+
+:root[data-theme="light"] .hero-photo-wrap,
+:root[data-theme="light"] .experience-card,
+:root[data-theme="light"] .about-panel,
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .keyword-pill {
+  border-color: rgba(59, 82, 144, 0.26);
+}
+
+:root[data-theme="light"] .experience-card,
+:root[data-theme="light"] .about-panel,
+:root[data-theme="light"] .card {
+  background: linear-gradient(170deg, rgba(255, 255, 255, 0.78), rgba(233, 239, 252, 0.62));
+}
+
+:root[data-theme="light"] .keyword-pill {
+  color: #1d2b4d;
+  background: linear-gradient(160deg, rgba(202, 217, 255, 0.72), rgba(241, 245, 255, 0.86));
+}
+
+:root[data-theme="light"] .btn.ghost {
+  border-color: rgba(59, 82, 144, 0.35);
+}
+
 @media (max-width: 820px) {
   .top-nav {
     flex-wrap: wrap;
     justify-content: center;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-photo-wrap {
+    width: 190px;
+    height: 190px;
   }
 }
 
