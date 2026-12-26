@@ -116,6 +116,25 @@ main {
   color: #b6c0ef;
 }
 
+.hero-location {
+  margin: 0.4rem 0 0;
+  color: #9fb0ee;
+}
+
+.section-subtitle {
+  margin-top: 0;
+  color: #b6c0ef;
+}
+
+.stacked-text {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.stacked-text p {
+  margin: 0;
+}
+
 .stats-row {
   margin-top: 1.2rem;
   display: grid;
@@ -351,6 +370,32 @@ main {
 }
 
 .experience-card li {
+  color: #d7ddfa;
+}
+
+.tech-pills {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.case-grid,
+.skill-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.impact-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.impact-list li {
   color: #d7ddfa;
 }
 

@@ -3,224 +3,304 @@ export const translations = {
     name: "César Rodrigues de Sousa",
     role: "Software Architect • Cloud & Sistemas Distribuídos",
     heroTag: "Software Architect • Cloud • Arquitetura Distribuída",
-    heroTitle: "César Rodrigues de Sousa — Software Architect para produtos cloud escaláveis",
+    heroTitle: "Arquitetura de software para produtos escaláveis e confiáveis",
     heroText:
-      "Portfólio profissional com foco em arquitetura de software para cloud, escalabilidade de plataformas e decisões técnicas orientadas a impacto de negócio.",
-    navProjects: "Projetos",
-    navAbout: "Resumo",
+      "Profissional com foco em arquitetura cloud-native, liderança técnica e entrega de soluções digitais orientadas a impacto de negócio.",
+    location: "Brasil • Remoto",
+    navAbout: "Sobre",
     navExperience: "Experiência",
+    navCases: "Casos",
+    navSkills: "Competências",
     navContact: "Contato",
-    quickStats: [
-      { label: "Anos de experiência", value: "12+" },
-      { label: "Foco técnico", value: "Cloud & Distribuídos" },
-      { label: "Modelo de atuação", value: "Remoto" },
+    ctaPrimary: "Falar comigo",
+    ctaSecondary: "Ver projetos",
+
+    aboutTitle: "Sobre",
+    aboutSubtitle: "Resumo profissional",
+    aboutParagraphs: [
+      "Sou Software Architect com experiência em arquitetura de soluções cloud e evolução de plataformas em cenários de alta demanda.",
+      "Atuo conectando estratégia de negócio com decisões técnicas, equilibrando velocidade de entrega, qualidade estrutural e sustentabilidade de longo prazo.",
+      "Tenho atuação prática em .NET, sistemas distribuídos, DevOps e observabilidade, com foco em escalabilidade, resiliência e segurança de aplicações.",
+      "Também lidero discussões de arquitetura, padrões técnicos e roadmap de modernização para reduzir risco e aumentar previsibilidade operacional.",
     ],
-    projectsTitle: "Projetos em destaque",
-    aboutTitle: "Apresentação profissional para entrevistas",
-    aboutText:
-      "Sou arquiteto de software com experiência em soluções cloud-native, arquitetura distribuída e evolução de plataformas com foco em escala, resiliência e sustentabilidade técnica.",
-    aboutHighlightsTitle: "Resumo executivo",
-    aboutHighlights: [
-      "Mais de 12 anos em engenharia de software com atuação ponta a ponta: discovery, arquitetura, implementação e evolução contínua.",
-      "Especialista em .NET, sistemas distribuídos e cloud, com histórico de modernização de aplicações críticas para alta disponibilidade e performance.",
-      "Definição de arquitetura alvo, padrões técnicos e roadmaps evolutivos para reduzir risco, acelerar entregas e ampliar capacidade de crescimento do produto.",
-    ],
-    aboutInterviewTitle: "Como eu agrego valor em uma vaga",
-    aboutInterviewPoints: [
-      "Traduzo objetivos estratégicos em arquitetura executável, equilibrando velocidade de entrega e qualidade estrutural.",
-      "Estruturo decisões para escalar produtos com segurança: observabilidade, resiliência, governança técnica e redução de dívida.",
-      "Conduzo evolução arquitetural de médio e longo prazo para diminuir custo de manutenção e aumentar previsibilidade operacional.",
-    ],
-    keywordsTitle: "Competências",
-    keywords: [
-      ".NET",
-      "C#",
-      "ASP.NET Core",
-      "Arquitetura de Microserviços",
-      "Sistemas Distribuídos",
-      "Cloud Architecture",
-      "Azure",
-      "AWS",
-      "Kubernetes",
-      "Docker",
-      "Event-Driven Architecture",
-      "CI/CD",
-      "DevOps",
-      "Observabilidade",
-      "Segurança de Aplicações",
-      "Liderança Técnica",
-      "Mentoria de Times",
-      "Arquitetura de Software",
-      "Escalabilidade",
-    ],
-    experienceTitle: "Experiência profissional",
+
+    experienceTitle: "Experiência",
+    experienceSubtitle: "Entrega de arquitetura e engenharia para produtos digitais",
     experienceItems: [
       {
         role: "Software Architect / Tech Lead",
         company: "Projetos de plataformas digitais",
         period: "Atuação recente",
         summary:
-          "Condução de decisões arquiteturais para sistemas cloud-native com foco em escalabilidade, confiabilidade e governança técnica.",
-        achievements: [
-          "Definição de arquitetura alvo e padrões técnicos para reduzir débito e elevar previsibilidade de entrega.",
-          "Estruturação de práticas de observabilidade, segurança e resiliência para ambientes críticos.",
-          "Apoio direto a squads em decisões de design, performance e evolução contínua.",
+          "Condução de decisões arquiteturais para sistemas cloud-native com foco em escala, confiabilidade e governança técnica.",
+        highlights: [
+          "Definição de arquitetura alvo e padrões técnicos para evolução contínua.",
+          "Estruturação de práticas de observabilidade, segurança e resiliência.",
+          "Suporte técnico a squads em decisões de design, performance e operação.",
         ],
+        tech: [".NET", "Azure", "AWS", "Kubernetes", "CI/CD"],
       },
       {
         role: "Engenheiro de Software Sênior",
         company: "Produtos web e APIs corporativas",
         period: "Experiência consolidada",
         summary:
-          "Entrega de soluções end-to-end em .NET e ecossistemas distribuídos, alinhando requisitos de produto a decisões técnicas sustentáveis.",
-        achievements: [
-          "Modernização de aplicações legadas com foco em disponibilidade e eficiência operacional.",
-          "Evolução de pipelines CI/CD para acelerar releases com segurança e qualidade.",
+          "Entrega end-to-end de aplicações e APIs, alinhando requisitos de produto a decisões técnicas escaláveis.",
+        highlights: [
+          "Modernização de aplicações legadas e melhoria de disponibilidade.",
+          "Evolução de pipelines de entrega para acelerar releases com qualidade.",
+        ],
+        tech: ["C#", "ASP.NET Core", "APIs REST", "Docker", "SQL"],
+      },
+    ],
+
+    caseStudiesTitle: "Experiência de engenharia selecionada",
+    caseStudiesSubtitle: "Casos técnicos com foco em arquitetura e escalabilidade",
+    caseContextLabel: "Contexto",
+    caseChallengeLabel: "Desafio",
+    caseContributionLabel: "Contribuição",
+    caseOutcomeLabel: "Resultado",
+    caseStudies: [
+      {
+        title: "Escalabilidade de plataforma cloud",
+        context: "Ambiente com crescimento contínuo de demanda e integração entre múltiplos serviços.",
+        challenge:
+          "Escalar o produto sem aumentar fragilidade operacional e sem comprometer velocidade de entrega.",
+        contribution: [
+          "Reorganização de domínio e fronteiras técnicas entre serviços.",
+          "Padronização de observabilidade e métricas de saúde de sistema.",
+          "Estratégia de evolução incremental com baixo risco de rollout.",
+        ],
+        outcome: [
+          "Maior previsibilidade operacional e redução de incidentes recorrentes.",
+          "Base arquitetural mais preparada para crescimento.",
+        ],
+      },
+      {
+        title: "Modernização e redução de débito técnico",
+        context: "Aplicações com regras críticas e alto custo de manutenção.",
+        challenge:
+          "Evoluir arquitetura e produtividade sem interrupção da operação de negócio.",
+        contribution: [
+          "Plano de modernização por ondas com priorização orientada a impacto.",
+          "Criação de padrões técnicos reutilizáveis para acelerar entregas.",
+          "Adoção de práticas de qualidade e governança de código.",
+        ],
+        outcome: [
+          "Melhoria de mantenabilidade e redução de retrabalho em entregas.",
+          "Time com maior autonomia técnica para evolução do produto.",
         ],
       },
     ],
-    educationTitle: "Formação e desenvolvimento contínuo",
+
+    projectsTitle: "Projetos em destaque",
+    projects: [
+      {
+        title: "AgenteDecisao",
+        badge: ".NET",
+        href: "https://github.com/RodriguesCesar/AgenteDecisao",
+        description:
+          "Plataforma de decisão com API resiliente, hardening de segurança e observabilidade para cenários críticos.",
+      },
+      {
+        title: "PortalAluno",
+        badge: "TypeScript",
+        href: "https://github.com/RodriguesCesar/PortalAluno",
+        description:
+          "Plataforma educacional web com arquitetura moderna e evolução contínua orientada a produto.",
+      },
+      {
+        title: "AiMultiAgent",
+        badge: "AI",
+        href: "https://github.com/RodriguesCesar/AiMultiAgent",
+        description:
+          "Laboratório de IA multiagente para validar estratégias de automação aplicada ao negócio.",
+      },
+    ],
+
+    skillsTitle: "Competências técnicas",
+    skillsSubtitle: "Especialização em arquitetura, cloud e engenharia de software",
+    skillGroups: [
+      { title: "Arquitetura", items: ["Arquitetura de Software", "Microserviços", "Sistemas Distribuídos", "Event-Driven"] },
+      { title: "Cloud & Infra", items: ["Azure", "AWS", "Kubernetes", "Docker", "CI/CD"] },
+      { title: "Stack principal", items: [".NET", "C#", "ASP.NET Core", "APIs REST", "SQL"] },
+      { title: "Qualidade", items: ["Observabilidade", "Segurança de Aplicações", "Testes", "Code Review"] },
+    ],
+
+    impactTitle: "Performance & impacto de engenharia",
+    impactSubtitle: "Resultados de arquitetura e execução técnica",
+    impactItems: [
+      "Melhoria de previsibilidade operacional em ambientes de alta complexidade.",
+      "Redução de risco técnico com decisões arquiteturais orientadas a longo prazo.",
+      "Aceleração de entregas com padrões reutilizáveis e pipelines mais robustos.",
+    ],
+
+    educationTitle: "Formação & desenvolvimento contínuo",
     educationItems: [
-      "Atualização contínua em arquitetura de software, cloud e sistemas distribuídos.",
-      "Prática constante com estudos aplicados em engenharia de plataforma e liderança técnica.",
+      "Evolução contínua em arquitetura de software, cloud e sistemas distribuídos.",
+      "Estudo aplicado em liderança técnica, engenharia de plataforma e qualidade.",
+      "Atualização constante em práticas de segurança, confiabilidade e escalabilidade.",
     ],
-    contactTitle: "Vamos construir algo grande juntos?",
+
+    contactTitle: "Contato",
+    contactSubtitle: "Disponível para oportunidades de Software Architect (remoto)",
     contactText:
-      "Estou disponível para processos seletivos em posições de Software Architect, com preferência por atuação remota e desafios de arquitetura cloud em escala.",
-    contactHighlightsTitle: "Perfil ideal de oportunidade",
-    contactHighlights: [
-      "Arquitetura de soluções cloud-native para produtos com alta demanda e requisitos de crescimento contínuo.",
-      "Definição de padrões para escalabilidade, confiabilidade e segurança em ecossistemas distribuídos.",
-      "Parceria com produto e engenharia para transformar estratégia de negócio em decisões arquiteturais mensuráveis.",
-    ],
+      "Vamos conversar sobre como posso contribuir com estratégia técnica, evolução arquitetural e escala de produto no seu time.",
+    contactPoints: ["Atuação remota", "Foco em arquitetura cloud", "Liderança técnica hands-on"],
     ctaEmail: "Agendar conversa por e-mail",
     ctaLinkedin: "Falar no LinkedIn",
+    ctaGithub: "Ver GitHub",
   },
   en: {
     name: "César Rodrigues de Sousa",
     role: "Software Architect • Cloud & Distributed Systems",
     heroTag: "Software Architect • Cloud • Distributed Architecture",
-    heroTitle: "César Rodrigues de Sousa — Software Architect for scalable cloud products",
+    heroTitle: "Software architecture for scalable and reliable products",
     heroText:
-      "Professional portfolio focused on cloud software architecture, platform scalability, and technical decisions that drive business outcomes.",
-    navProjects: "Projects",
-    navAbout: "Summary",
+      "Professional focused on cloud-native architecture, technical leadership, and digital solution delivery aligned with business outcomes.",
+    location: "Brazil • Remote",
+    navAbout: "About",
     navExperience: "Experience",
+    navCases: "Case studies",
+    navSkills: "Skills",
     navContact: "Contact",
-    quickStats: [
-      { label: "Years of experience", value: "12+" },
-      { label: "Technical focus", value: "Cloud & Distributed" },
-      { label: "Work model", value: "Remote" },
+    ctaPrimary: "Contact me",
+    ctaSecondary: "View projects",
+
+    aboutTitle: "About",
+    aboutSubtitle: "Professional summary",
+    aboutParagraphs: [
+      "I am a Software Architect with experience in cloud solution architecture and platform evolution for high-demand environments.",
+      "I connect business strategy with technical decisions, balancing delivery speed, structural quality, and long-term sustainability.",
+      "I work hands-on with .NET, distributed systems, DevOps, and observability with strong focus on scalability, resilience, and application security.",
+      "I also lead architecture discussions, technical standards, and modernization roadmaps to reduce risk and improve operational predictability.",
     ],
-    projectsTitle: "Featured projects",
-    aboutTitle: "Professional profile for interviews",
-    aboutText:
-      "I am a software architect with hands-on experience in cloud-native solutions, distributed architecture, and platform evolution focused on scale, resilience, and technical sustainability.",
-    aboutHighlightsTitle: "Executive summary",
-    aboutHighlights: [
-      "12+ years in software engineering across the full lifecycle: discovery, architecture, implementation, and continuous evolution.",
-      "Specialist in .NET, distributed systems, and cloud, with a track record of modernizing critical applications for high availability and performance.",
-      "Definition of target architecture, engineering standards, and evolutionary roadmaps to reduce risk, accelerate delivery, and increase product scalability.",
-    ],
-    aboutInterviewTitle: "How I create value in a role",
-    aboutInterviewPoints: [
-      "I translate strategic goals into executable architecture, balancing delivery speed with structural quality.",
-      "I drive product scalability through resilient design, observability, technical governance, and debt reduction.",
-      "I lead mid and long-term architecture evolution to lower maintenance cost and improve operational predictability.",
-    ],
-    keywordsTitle: "Core skills",
-    keywords: [
-      ".NET",
-      "C#",
-      "ASP.NET Core",
-      "Microservices Architecture",
-      "Distributed Systems",
-      "Cloud Architecture",
-      "Azure",
-      "AWS",
-      "Kubernetes",
-      "Docker",
-      "Event-Driven Architecture",
-      "CI/CD",
-      "DevOps",
-      "Observability",
-      "Application Security",
-      "Technical Leadership",
-      "Team Mentoring",
-      "Software Architecture",
-      "Scalability",
-    ],
-    experienceTitle: "Professional experience",
+
+    experienceTitle: "Experience",
+    experienceSubtitle: "Architecture and engineering delivery for digital products",
     experienceItems: [
       {
         role: "Software Architect / Tech Lead",
         company: "Digital platform initiatives",
         period: "Recent scope",
         summary:
-          "Led architecture decisions for cloud-native systems with focus on scalability, reliability, and technical governance.",
-        achievements: [
-          "Defined target architecture and engineering standards to reduce technical debt and improve delivery predictability.",
-          "Established observability, security, and resilience practices for critical environments.",
-          "Provided hands-on support to squads on design, performance, and continuous evolution decisions.",
+          "Led architecture decisions for cloud-native systems with focus on scale, reliability, and technical governance.",
+        highlights: [
+          "Defined target architecture and technical standards for continuous evolution.",
+          "Established observability, security, and resilience practices.",
+          "Hands-on support to squads on design, performance, and operations.",
         ],
+        tech: [".NET", "Azure", "AWS", "Kubernetes", "CI/CD"],
       },
       {
         role: "Senior Software Engineer",
         company: "Web products and enterprise APIs",
         period: "Consolidated experience",
         summary:
-          "Delivered end-to-end solutions in .NET and distributed ecosystems, aligning product requirements with sustainable technical decisions.",
-        achievements: [
-          "Modernized legacy applications with focus on availability and operational efficiency.",
-          "Improved CI/CD pipelines to accelerate releases with quality and safety.",
+          "Delivered end-to-end applications and APIs, aligning product requirements with scalable technical decisions.",
+        highlights: [
+          "Modernized legacy applications and improved availability.",
+          "Enhanced delivery pipelines to accelerate releases with quality.",
+        ],
+        tech: ["C#", "ASP.NET Core", "REST APIs", "Docker", "SQL"],
+      },
+    ],
+
+    caseStudiesTitle: "Selected engineering experience",
+    caseStudiesSubtitle: "Technical cases focused on architecture and scalability",
+    caseContextLabel: "Context",
+    caseChallengeLabel: "Challenge",
+    caseContributionLabel: "Contribution",
+    caseOutcomeLabel: "Outcome",
+    caseStudies: [
+      {
+        title: "Cloud platform scalability",
+        context: "Environment with continuous demand growth and multi-service integration.",
+        challenge:
+          "Scale the product without increasing operational fragility or slowing down delivery.",
+        contribution: [
+          "Reorganized domain boundaries across services.",
+          "Standardized observability and system health metrics.",
+          "Designed an incremental evolution strategy with low rollout risk.",
+        ],
+        outcome: [
+          "Improved operational predictability and fewer recurring incidents.",
+          "Architecture foundation better prepared for growth.",
+        ],
+      },
+      {
+        title: "Modernization and technical debt reduction",
+        context: "Applications with critical rules and high maintenance cost.",
+        challenge:
+          "Evolve architecture and productivity without interrupting business operations.",
+        contribution: [
+          "Created a phased modernization plan prioritized by impact.",
+          "Built reusable technical standards to speed up delivery.",
+          "Adopted quality and code governance practices.",
+        ],
+        outcome: [
+          "Better maintainability and reduced rework in deliveries.",
+          "Higher technical autonomy for product evolution.",
         ],
       },
     ],
-    educationTitle: "Education and continuous development",
+
+    projectsTitle: "Featured projects",
+    projects: [
+      {
+        title: "AgenteDecisao",
+        badge: ".NET",
+        href: "https://github.com/RodriguesCesar/AgenteDecisao",
+        description:
+          "Decision platform with resilient APIs, security hardening, and observability for critical scenarios.",
+      },
+      {
+        title: "PortalAluno",
+        badge: "TypeScript",
+        href: "https://github.com/RodriguesCesar/PortalAluno",
+        description:
+          "Educational web platform with modern architecture and continuous product-driven evolution.",
+      },
+      {
+        title: "AiMultiAgent",
+        badge: "AI",
+        href: "https://github.com/RodriguesCesar/AiMultiAgent",
+        description:
+          "Multi-agent AI lab to validate business-oriented automation strategies.",
+      },
+    ],
+
+    skillsTitle: "Technical skills",
+    skillsSubtitle: "Specialization in architecture, cloud, and software engineering",
+    skillGroups: [
+      { title: "Architecture", items: ["Software Architecture", "Microservices", "Distributed Systems", "Event-Driven"] },
+      { title: "Cloud & Infra", items: ["Azure", "AWS", "Kubernetes", "Docker", "CI/CD"] },
+      { title: "Core stack", items: [".NET", "C#", "ASP.NET Core", "REST APIs", "SQL"] },
+      { title: "Quality", items: ["Observability", "Application Security", "Testing", "Code Review"] },
+    ],
+
+    impactTitle: "Engineering performance & impact",
+    impactSubtitle: "Outcomes from architecture and technical execution",
+    impactItems: [
+      "Improved operational predictability in high-complexity environments.",
+      "Reduced technical risk through long-term architecture decisions.",
+      "Faster delivery through reusable standards and stronger pipelines.",
+    ],
+
+    educationTitle: "Education & continuous development",
     educationItems: [
-      "Continuous learning in software architecture, cloud, and distributed systems.",
-      "Ongoing applied study in platform engineering and technical leadership.",
+      "Continuous growth in software architecture, cloud, and distributed systems.",
+      "Applied learning in technical leadership, platform engineering, and quality.",
+      "Ongoing updates in security, reliability, and scalability practices.",
     ],
-    contactTitle: "Shall we build something remarkable together?",
+
+    contactTitle: "Contact",
+    contactSubtitle: "Open to remote Software Architect opportunities",
     contactText:
-      "I am available for Software Architect interview processes, with preference for remote opportunities and high-scale cloud architecture challenges.",
-    contactHighlightsTitle: "Ideal opportunity profile",
-    contactHighlights: [
-      "Cloud-native architecture for products with high demand and continuous growth requirements.",
-      "Definition of patterns for scalability, reliability, and security across distributed ecosystems.",
-      "Strong partnership with product and engineering to convert business strategy into measurable architectural outcomes.",
-    ],
+      "Let’s talk about how I can help your team with technical strategy, architecture evolution, and product scalability.",
+    contactPoints: ["Remote work model", "Cloud architecture focus", "Hands-on technical leadership"],
     ctaEmail: "Schedule a conversation by email",
     ctaLinkedin: "Message me on LinkedIn",
+    ctaGithub: "View GitHub",
   },
 };
-
-export const projects = [
-  {
-    title: "AgenteDecisao",
-    badge: ".NET",
-    href: "https://github.com/RodriguesCesar/AgenteDecisao",
-    descriptionPt:
-      "Plataforma de decisão com API resiliente, hardening de segurança e observabilidade para elevar confiabilidade operacional em cenários críticos.",
-    descriptionEn:
-      "Decision platform with a resilient API, security hardening, and observability to increase reliability in critical scenarios.",
-  },
-  {
-    title: "PortalAluno",
-    badge: "TypeScript",
-    href: "https://github.com/RodriguesCesar/PortalAluno",
-    descriptionPt:
-      "Plataforma educacional web com arquitetura moderna, foco em experiência do usuário e evolução contínua orientada a métricas de produto.",
-    descriptionEn:
-      "Educational web platform with modern architecture, strong user experience focus, and continuous product-driven evolution.",
-  },
-  {
-    title: "AiMultiAgent",
-    badge: "AI",
-    href: "https://github.com/RodriguesCesar/AiMultiAgent",
-    descriptionPt:
-      "Laboratório de IA multiagente para validar automação inteligente e acelerar a aplicação prática de IA em desafios de negócio.",
-    descriptionEn:
-      "Multi-agent AI lab to validate automation strategies and practical business applications of artificial intelligence.",
-  },
-];
