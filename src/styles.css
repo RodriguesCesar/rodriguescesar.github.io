@@ -116,6 +116,41 @@ main {
   color: #b6c0ef;
 }
 
+.stats-row {
+  margin-top: 1.2rem;
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  perspective: 900px;
+}
+
+.stat-card {
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: linear-gradient(160deg, rgba(42, 59, 118, 0.58), rgba(15, 23, 42, 0.72));
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.stat-card span {
+  display: block;
+  font-size: 0.76rem;
+  color: #b9c3ef;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px) rotateX(4deg);
+  border-color: rgba(142, 164, 255, 0.7);
+}
+
 .content-block {
   padding: 1.5rem;
 }
@@ -224,6 +259,98 @@ main {
 }
 
 .about-panel li {
+  color: #d7ddfa;
+}
+
+.education-panel {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.education-panel h3 {
+  margin: 0 0 0.75rem;
+  color: #cdd7ff;
+}
+
+.education-panel ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.education-panel li {
+  color: #d7ddfa;
+}
+
+.experience-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  perspective: 1100px;
+}
+
+.experience-card {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(170deg, rgba(22, 32, 63, 0.74), rgba(15, 23, 42, 0.52));
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.3);
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.experience-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(147, 197, 253, 0.14) 52%, transparent 78%);
+  transform: translateX(-120%);
+  animation: panelSweep 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.experience-card:hover {
+  transform: translateY(-3px) rotateX(2deg) rotateY(-2deg);
+  border-color: rgba(142, 164, 255, 0.7);
+}
+
+.experience-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.experience-head h3 {
+  margin: 0;
+  font-size: 1.03rem;
+}
+
+.experience-head span {
+  font-size: 0.8rem;
+  color: #b6c0ef;
+}
+
+.experience-company {
+  margin: 0.35rem 0 0.6rem;
+  color: #cdd7ff;
+  font-weight: 600;
+}
+
+.experience-card ul {
+  margin: 0.7rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.experience-card li {
   color: #d7ddfa;
 }
 
@@ -344,12 +471,15 @@ main {
   }
 
   .keyword-pill:hover,
-  .about-panel:hover {
+  .about-panel:hover,
+  .experience-card:hover,
+  .stat-card:hover {
     transform: none !important;
   }
 
   .keyword-pill::after,
-  .about-panel::after {
+  .about-panel::after,
+  .experience-card::after {
     animation: none !important;
   }
 }

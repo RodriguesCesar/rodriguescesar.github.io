@@ -8,7 +8,13 @@ export const translations = {
       "Portfólio profissional com foco em arquitetura de software para cloud, escalabilidade de plataformas e decisões técnicas orientadas a impacto de negócio.",
     navProjects: "Projetos",
     navAbout: "Resumo",
+    navExperience: "Experiência",
     navContact: "Contato",
+    quickStats: [
+      { label: "Anos de experiência", value: "12+" },
+      { label: "Foco técnico", value: "Cloud & Distribuídos" },
+      { label: "Modelo de atuação", value: "Remoto" },
+    ],
     projectsTitle: "Projetos em destaque",
     aboutTitle: "Apresentação profissional para entrevistas",
     aboutText:
@@ -47,6 +53,37 @@ export const translations = {
       "Arquitetura de Software",
       "Escalabilidade",
     ],
+    experienceTitle: "Experiência profissional",
+    experienceItems: [
+      {
+        role: "Software Architect / Tech Lead",
+        company: "Projetos de plataformas digitais",
+        period: "Atuação recente",
+        summary:
+          "Condução de decisões arquiteturais para sistemas cloud-native com foco em escalabilidade, confiabilidade e governança técnica.",
+        achievements: [
+          "Definição de arquitetura alvo e padrões técnicos para reduzir débito e elevar previsibilidade de entrega.",
+          "Estruturação de práticas de observabilidade, segurança e resiliência para ambientes críticos.",
+          "Apoio direto a squads em decisões de design, performance e evolução contínua.",
+        ],
+      },
+      {
+        role: "Engenheiro de Software Sênior",
+        company: "Produtos web e APIs corporativas",
+        period: "Experiência consolidada",
+        summary:
+          "Entrega de soluções end-to-end em .NET e ecossistemas distribuídos, alinhando requisitos de produto a decisões técnicas sustentáveis.",
+        achievements: [
+          "Modernização de aplicações legadas com foco em disponibilidade e eficiência operacional.",
+          "Evolução de pipelines CI/CD para acelerar releases com segurança e qualidade.",
+        ],
+      },
+    ],
+    educationTitle: "Formação e desenvolvimento contínuo",
+    educationItems: [
+      "Atualização contínua em arquitetura de software, cloud e sistemas distribuídos.",
+      "Prática constante com estudos aplicados em engenharia de plataforma e liderança técnica.",
+    ],
     contactTitle: "Vamos construir algo grande juntos?",
     contactText:
       "Estou disponível para processos seletivos em posições de Software Architect, com preferência por atuação remota e desafios de arquitetura cloud em escala.",
@@ -68,7 +105,13 @@ export const translations = {
       "Professional portfolio focused on cloud software architecture, platform scalability, and technical decisions that drive business outcomes.",
     navProjects: "Projects",
     navAbout: "Summary",
+    navExperience: "Experience",
     navContact: "Contact",
+    quickStats: [
+      { label: "Years of experience", value: "12+" },
+      { label: "Technical focus", value: "Cloud & Distributed" },
+      { label: "Work model", value: "Remote" },
+    ],
     projectsTitle: "Featured projects",
     aboutTitle: "Professional profile for interviews",
     aboutText:
@@ -106,6 +149,37 @@ export const translations = {
       "Team Mentoring",
       "Software Architecture",
       "Scalability",
+    ],
+    experienceTitle: "Professional experience",
+    experienceItems: [
+      {
+        role: "Software Architect / Tech Lead",
+        company: "Digital platform initiatives",
+        period: "Recent scope",
+        summary:
+          "Led architecture decisions for cloud-native systems with focus on scalability, reliability, and technical governance.",
+        achievements: [
+          "Defined target architecture and engineering standards to reduce technical debt and improve delivery predictability.",
+          "Established observability, security, and resilience practices for critical environments.",
+          "Provided hands-on support to squads on design, performance, and continuous evolution decisions.",
+        ],
+      },
+      {
+        role: "Senior Software Engineer",
+        company: "Web products and enterprise APIs",
+        period: "Consolidated experience",
+        summary:
+          "Delivered end-to-end solutions in .NET and distributed ecosystems, aligning product requirements with sustainable technical decisions.",
+        achievements: [
+          "Modernized legacy applications with focus on availability and operational efficiency.",
+          "Improved CI/CD pipelines to accelerate releases with quality and safety.",
+        ],
+      },
+    ],
+    educationTitle: "Education and continuous development",
+    educationItems: [
+      "Continuous learning in software architecture, cloud, and distributed systems.",
+      "Ongoing applied study in platform engineering and technical leadership.",
     ],
     contactTitle: "Shall we build something remarkable together?",
     contactText:

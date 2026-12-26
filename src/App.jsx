@@ -20,8 +20,9 @@ export default function App() {
       <header className="top-nav">
         <div className="brand">{t.name}</div>
         <nav>
-          <a href="#projects">{t.navProjects}</a>
           <a href="#about">{t.navAbout}</a>
+          <a href="#experience">{t.navExperience}</a>
+          <a href="#projects">{t.navProjects}</a>
           <a href="#contact">{t.navContact}</a>
         </nav>
         <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
@@ -35,6 +36,14 @@ export default function App() {
           <h1>{t.heroTitle}</h1>
           <p className="hero-text">{t.heroText}</p>
           <div className="hero-meta">{t.role}</div>
+          <div className="stats-row">
+            {t.quickStats.map((stat) => (
+              <div key={stat.label} className="stat-card">
+                <span>{stat.label}</span>
+                <strong>{stat.value}</strong>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section id="projects" className="content-block glass">
@@ -83,6 +92,35 @@ export default function App() {
                 ))}
               </ul>
             </article>
+          </div>
+          <div className="education-panel">
+            <h3>{t.educationTitle}</h3>
+            <ul>
+              {t.educationItems.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section id="experience" className="content-block glass">
+          <h2>{t.experienceTitle}</h2>
+          <div className="experience-grid">
+            {t.experienceItems.map((item) => (
+              <article key={`${item.role}-${item.company}`} className="experience-card">
+                <div className="experience-head">
+                  <h3>{item.role}</h3>
+                  <span>{item.period}</span>
+                </div>
+                <p className="experience-company">{item.company}</p>
+                <p>{item.summary}</p>
+                <ul>
+                  {item.achievements.map((achievement) => (
+                    <li key={achievement}>{achievement}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
           </div>
         </section>
 
