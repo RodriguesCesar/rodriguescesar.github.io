@@ -30,21 +30,23 @@ export default function App() {
     <div className="app-shell" id="top">
       <BackgroundScene reducedMotion={reducedMotion} theme={theme} />
       <header className="top-nav">
-        <div className="brand">{t.name}</div>
-        <nav>
-          <a href="#about">{t.navAbout}</a>
-          <a href="#experience">{t.navExperience}</a>
-          <a href="#cases">{t.navCases}</a>
-          <a href="#skills">{t.navSkills}</a>
-          <a href="#contact">{t.navContact}</a>
-        </nav>
-        <div className="top-actions">
-          <button className="theme-switch" onClick={() => setTheme((prev) => (prev === "dark" ? "light" : "dark"))}>
-            {theme === "dark" ? t.themeLight : t.themeDark}
-          </button>
-          <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
-            {lang === "pt-BR" ? "EN" : "PT-BR"}
-          </button>
+        <div className="top-nav-inner">
+          <div className="brand">{t.name}</div>
+          <nav>
+            <a href="#about">{t.navAbout}</a>
+            <a href="#experience">{t.navExperience}</a>
+            <a href="#cases">{t.navCases}</a>
+            <a href="#skills">{t.navSkills}</a>
+            <a href="#contact">{t.navContact}</a>
+          </nav>
+          <div className="top-actions">
+            <button className="theme-switch" onClick={() => setTheme((prev) => (prev === "dark" ? "light" : "dark"))}>
+              {theme === "dark" ? t.themeLight : t.themeDark}
+            </button>
+            <button className="lang-switch" onClick={() => setLang((prev) => (prev === "pt-BR" ? "en" : "pt-BR"))}>
+              {lang === "pt-BR" ? "EN" : "PT-BR"}
+            </button>
+          </div>
         </div>
       </header>
 
@@ -57,6 +59,15 @@ export default function App() {
               <p className="hero-text">{t.heroText}</p>
               <div className="hero-meta">{t.role}</div>
               <p className="hero-location">{t.location}</p>
+              <div className="hero-links">
+                <a href="https://www.linkedin.com/in/cesarrodriguesdesousa/" target="_blank" rel="noreferrer">
+                  LinkedIn
+                </a>
+                <span>•</span>
+                <a href="https://github.com/RodriguesCesar" target="_blank" rel="noreferrer">
+                  GitHub
+                </a>
+              </div>
               <div className="cta-row">
                 <a href="#contact" className="btn">
                   {t.ctaPrimary}
@@ -68,11 +79,22 @@ export default function App() {
                   {t.ctaResume}
                 </a>
               </div>
+              <div className="stats-row">
+                {t.heroHighlights.map((item) => (
+                  <article key={item.label} className="stat-card">
+                    <span>{item.label}</span>
+                    <strong>{item.value}</strong>
+                  </article>
+                ))}
+              </div>
             </div>
             <div className="hero-photo-wrap">
               <img src={heroPhoto} alt={t.heroPhotoAlt} className="hero-photo" />
             </div>
           </div>
+          <a href="#experience" className="hero-scroll">
+            {t.heroScroll}
+          </a>
         </section>
 
         <section id="about" className="content-block glass">

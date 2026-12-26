@@ -17,7 +17,13 @@ export const translations = {
     ctaPrimary: "Falar comigo",
     ctaSecondary: "Ver projetos",
     ctaResume: "Download currículo",
+    heroScroll: "Ver experiência",
     heroPhotoAlt: "Foto de César Rodrigues",
+    heroHighlights: [
+      { label: "Foco atual", value: "Arquitetura cloud-native" },
+      { label: "Modelo de atuação", value: "Liderança técnica hands-on" },
+      { label: "Objetivo", value: "Produtos escaláveis e confiáveis" },
+    ],
 
     aboutTitle: "Sobre",
     aboutSubtitle: "Resumo profissional",
@@ -173,7 +179,13 @@ export const translations = {
     ctaPrimary: "Contact me",
     ctaSecondary: "View projects",
     ctaResume: "Download resume",
+    heroScroll: "View experience",
     heroPhotoAlt: "Photo of César Rodrigues",
+    heroHighlights: [
+      { label: "Current focus", value: "Cloud-native architecture" },
+      { label: "Working model", value: "Hands-on technical leadership" },
+      { label: "Goal", value: "Scalable and reliable products" },
+    ],
 
     aboutTitle: "About",
     aboutSubtitle: "Professional summary",
