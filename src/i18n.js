@@ -25,7 +25,7 @@ export const translations = {
       "Estruturo decisões para escalar produtos com segurança: observabilidade, resiliência, governança técnica e redução de dívida.",
       "Conduzo evolução arquitetural de médio e longo prazo para diminuir custo de manutenção e aumentar previsibilidade operacional.",
     ],
-    keywordsTitle: "Competências-chave (ATS)",
+    keywordsTitle: "Competências",
     keywords: [
       ".NET",
       "C#",
@@ -85,7 +85,7 @@ export const translations = {
       "I drive product scalability through resilient design, observability, technical governance, and debt reduction.",
       "I lead mid and long-term architecture evolution to lower maintenance cost and improve operational predictability.",
     ],
-    keywordsTitle: "Core skills (ATS)",
+    keywordsTitle: "Core skills",
     keywords: [
       ".NET",
       "C#",
